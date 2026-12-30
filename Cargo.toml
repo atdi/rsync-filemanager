@@ -1,0 +1,29 @@
+[package]
+name = "rsync-filemanager"
+version = "0.1.0"
+edition = "2021"
+description = "Hetzner Storage Box desktop client for macOS"
+authors = ["Aurel Avramescu"]
+license = "MIT"
+
+[[bin]]
+name = "HetznerStorageBox"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1.55.1", features = ["full"] }
+anyhow = "1.0.105"
+async-trait = "0.1.95"
+serde = { version = "1.0.230", features = ["derive"]}
+serde_json = "1.0.157"
+dirs = "7.0.0"
+iced = { version = "0.14.0", features = ["tokio"] }
+rfd = "0.17.2"
+env_logger = "0.11.13"
+futures-util = "0.3.34"
+russh = "0.45"
+russh-sftp = "2.4.0"
+chrono = { version = "0.4.46", features = ["serde"] }
+
+[dev-dependencies]
+bytes = "1"
